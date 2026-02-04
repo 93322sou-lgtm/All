@@ -1,0 +1,30 @@
+{
+  "volatility": { "trend": "Falling", "value": 957.18, "percent": 1.25 },
+
+  "cpr": { "low": 197.3, "high": 1171.07 },
+
+  "b": { "low": -53.33, "high": 226.31, "ratio": 0.01 },
+
+  "range": { "low": 0.93, "mid": 6.88, "high": 7.43 },
+
+  "ema5":  { "trend": "Falling", "value": -32.08, "diff": -21.45 },
+  "ema9":  { "trend": "Falling", "value": -17.76, "diff": -8.87 },
+  "ema14": { "trend": "Falling", "value": -5.53,  "diff": 1.83 },
+  "ema20": { "trend": "Rising",  "value": 17.85,  "diff": 21.86 },
+
+  "rsi": { "trend": "Falling", "value": 51.57, "prev": -1.23, "diff": -0.23 },
+  "adx": { "trend": "Falling", "value": 11.95, "prev": -0.73, "diff": -0.78 },
+
+  "plus_di":  { "trend": "Falling", "value": 22.12, "diff": -0.26 },
+  "minus_di": { "trend": "Falling", "value": 21.05, "diff": -0.25 },
+
+  "volume": { "trend": "Falling", "value": -189.33, "diff": -210.38 },
+  "vma": { "trend": "Rising", "value": 154.58 },
+  "vmagaps": { "trend": "Falling", "value": -146.66, "diff": -72.83 },
+
+  "sl": { "text": "Crosses Above 76083.23" },
+
+  "last_candle_size": 187.16,
+  "pnl": 24327.06,
+  "tax": 53.49
+}

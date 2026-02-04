@@ -1,0 +1,13 @@
+body {
+    font-family: Consolas, monospace;
+    background: #ffffff;
+}
+
+.line {
+    color: #2b2bd6;
+    margin: 2px 0;
+}
+
+.sep {
+    color: #000;
+}

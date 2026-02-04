@@ -1,0 +1,33 @@
+find pckages instaled
+----------------------------------
+pip freeze
+pip freeze > requirements.txt
+pip install -r requirements.txt
+
+
+Activate venv
+-------------------------------------
+.\\.venv\Scripts\Activate.ps1
+
+
+.\venv\Scripts\Activate
+.\venv\Scripts\Activate.ps1
+
+
+🔍 Find the exact global path (best way)
+
+Run this outside venv:
+--------------------------
+
+python -c "import site; print(site.getsitepackages())"
+
+
+For user installs:
+--------------------
+python -c "import site; print(site.getusersitepackages())"
+
+
+
+
+dir
+dir .\venv\Scripts
